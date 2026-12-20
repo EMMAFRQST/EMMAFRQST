@@ -34,4 +34,4 @@
 
    <p align="center"> She/they/kitt
 
-  <p align="center"> Emma frost's kin, ok? •ᴗ•
+  <p align="center"> Emma frost's wife, ok? •ᴗ•
