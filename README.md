@@ -10,7 +10,7 @@
  <p align="center">
   
    
- <img width="500" src="https://i.ibb.co/nNrX5mY5/7131df4dcee90f17de91529b51cb4da3.jpg" alt="EmmaBanner">
+ <img width="700" src="https://i.ibb.co/nNrX5mY5/7131df4dcee90f17de91529b51cb4da3.jpg" alt="EmmaBanner">
 
 
 ┆　┆　┆　┆　┆
