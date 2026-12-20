@@ -7,10 +7,10 @@
 <p align="center">
   $\color{#8695d1}{\textsf{"𝑫𝒊𝒂𝒎𝒐𝒏𝒅𝒔 𝒔𝒕𝒂𝒚 𝒇𝒐𝒓𝒆𝒗𝒆𝒓"}}$
 
- <div align="center">
+ <p align="center">
   
    
- ![](https://cdn.discordapp.com/attachments/1455197899800576094/1466773302277308653/456b26bbf99fe69565d90cc5807f226a.jpg?ex=697df696&is=697ca516&hm=b2b169a147a872ebc8e685f14899facbcb2e3773572978221b5a8abb3f54921f&)
+ <img width="500" src="https://i.ibb.co/nNrX5mY5/7131df4dcee90f17de91529b51cb4da3.jpg" alt="EmmaBanner">
 
 
 ┆　┆　┆　┆　┆
